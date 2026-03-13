@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Loaner Request">c66d3e12086732107f44cb12657cc456</application>
+        <assessment/>
+        <device_type/>
+        <filter table="x_cdltd_loaner_r_0_loaner_request">active=true^assigned_to=^EQ<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="assigned_to" goto="false" newquery="false" operator="=" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Open Unassigned</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_cdltd_loaner_r_0_loaner_request</name>
+        <order>500</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 06:46:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3f544f96086732107f44cb12657cc452</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open Unassigned</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_update_name>sys_app_module_3f544f96086732107f44cb12657cc452</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 06:46:21</sys_updated_on>
+        <timeline_page/>
+        <title>Open Unassigned</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</application>
+        <file_path/>
+        <instance_id>29b2fd92932f7210dd40768efaba1077</instance_id>
+        <instance_name>nowlearning-nlinst03944615-7syek-0001</instance_name>
+        <name>sys_app_module_3f544f96086732107f44cb12657cc452</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Loaner Request">c66d3e12086732107f44cb12657cc456</application><assessment/><device_type/><filter table="x_cdltd_loaner_r_0_loaner_request">active=true^assigned_to=^EQ<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="false" field="assigned_to" goto="false" newquery="false" operator="=" or="false" value=""/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></filter><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Open Unassigned</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_cdltd_loaner_r_0_loaner_request</name><order>500</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-13 06:46:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3f544f96086732107f44cb12657cc452</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Open Unassigned</sys_name><sys_overrides/><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package><sys_policy/><sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope><sys_update_name>sys_app_module_3f544f96086732107f44cb12657cc452</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-13 06:46:21</sys_updated_on><timeline_page/><title>Open Unassigned</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-290552181</payload_hash>
+        <record_name>Open Unassigned</record_name>
+        <reverted_from/>
+        <source>21aeae16082732107f44cb12657cc4d2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 06:46:21</sys_created_on>
+        <sys_id>bca403d6086732107f44cb12657cc456</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ce5f233440000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 06:46:21</sys_updated_on>
+        <type>Module</type>
+        <update_guid>38a403d6a96732100591a19035e4c456</update_guid>
+        <update_guid_history>38a403d6a96732100591a19035e4c456:-290552181</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Open Unassigned">d9554bd6086732107f44cb12657cc4cf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 06:49:23</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>01e2c80d314e43a281092bc95919ac24</sys_id>
+        <sys_metadata>3f544f96086732107f44cb12657cc452</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open Unassigned</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_scope_delete display_value="">98b0a1c2f97c4058b335a103769ec671</sys_scope_delete>
+        <sys_update_name>sys_app_module_3f544f96086732107f44cb12657cc452</sys_update_name>
+        <sys_update_version display_value="sys_app_module_3f544f96086732107f44cb12657cc452">bca403d6086732107f44cb12657cc456</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 06:49:23</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

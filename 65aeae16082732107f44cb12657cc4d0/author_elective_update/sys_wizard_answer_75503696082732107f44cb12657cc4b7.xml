@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>LoanerR</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>LoanerR</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">7f9a4bb5952332107f44693e6bc34ecb</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 05:17:40</sys_created_on>
+        <sys_id>75503696082732107f44cb12657cc4b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>LoanerR</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_update_name>sys_wizard_answer_75503696082732107f44cb12657cc4b7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 05:17:40</sys_updated_on>
+        <table/>
+        <target_url>x_cdltd_loaner_r_0_loanerr.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</application>
+        <file_path/>
+        <instance_id>29b2fd92932f7210dd40768efaba1077</instance_id>
+        <instance_name>nowlearning-nlinst03944615-7syek-0001</instance_name>
+        <name>sys_wizard_answer_75503696082732107f44cb12657cc4b7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>LoanerR</answer><button_label/><dependent_value/><element/><name>LoanerR</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">7f9a4bb5952332107f44693e6bc34ecb</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-13 05:17:40</sys_created_on><sys_id>75503696082732107f44cb12657cc4b7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>LoanerR</sys_name><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package><sys_policy/><sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope><sys_update_name>sys_wizard_answer_75503696082732107f44cb12657cc4b7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-13 05:17:40</sys_updated_on><table/><target_url>x_cdltd_loaner_r_0_loanerr.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>-567163324</payload_hash>
+        <record_name>LoanerR</record_name>
+        <reverted_from/>
+        <source>8a598b31952332107f44693e6bc34e19</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-03-11 17:49:57</sys_created_on>
+        <sys_id>df73cf56086732107f44cb12657cc484</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19cde0505880000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Answer</type>
+        <update_guid>9f73cf5684673210adb8e8da7b3bf784</update_guid>
+        <update_guid_history>9f73cf5684673210adb8e8da7b3bf784:-567163324</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 06:41:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>9f6b3ce72e6a43f4b7f7f8a83ebae264</sys_id>
+        <sys_metadata>75503696082732107f44cb12657cc4b7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>LoanerR</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_parent display_value="Task">7f9a4bb5952332107f44693e6bc34ecb</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_scope_delete display_value="">98b0a1c2f97c4058b335a103769ec671</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_75503696082732107f44cb12657cc4b7</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_75503696082732107f44cb12657cc4b7">df73cf56086732107f44cb12657cc484</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 06:41:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
