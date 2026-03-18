@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="DELETE">
+        <group/>
+        <hidden>false</hidden>
+        <name>Default_view_Copy</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 08:57:03</sys_created_on>
+        <sys_id>785f7a9fc86332107f444faae5df98ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default view Copy</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_update_name>sys_ui_view_785f7a9fc86332107f444faae5df98ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 08:57:03</sys_updated_on>
+        <title>Default view Copy</title>
+        <user/>
+    </sys_ui_view>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</application>
+        <file_path/>
+        <instance_id>29b2fd92932f7210dd40768efaba1077</instance_id>
+        <instance_name>nowlearning-nlinst03944615-7syek-0001</instance_name>
+        <name>sys_ui_view_785f7a9fc86332107f444faae5df98ea</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view"><sys_ui_view action="INSERT_OR_UPDATE"><group/><hidden>false</hidden><name>Default_view_Copy</name><roles/><sys_class_name>sys_ui_view</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-16 08:57:03</sys_created_on><sys_id>785f7a9fc86332107f444faae5df98ea</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Default view Copy</sys_name><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package><sys_policy/><sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope><sys_update_name>sys_ui_view_785f7a9fc86332107f444faae5df98ea</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-16 08:57:03</sys_updated_on><title>Default view Copy</title><user/></sys_ui_view></record_update>]]></payload>
+        <payload_hash>-1735602690</payload_hash>
+        <record_name>Default view Copy</record_name>
+        <reverted_from/>
+        <source>d66bda53c82332107f444faae5df98ec</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 08:57:03</sys_created_on>
+        <sys_id>f85fba9fc86332107f444faae5df984f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf5dcf1700000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 08:57:03</sys_updated_on>
+        <type>UI View</type>
+        <update_guid>f85f7a9f65633210fd26c63c99f623eb</update_guid>
+        <update_guid_history>f85f7a9f65633210fd26c63c99f623eb:-1735602690</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 09:31:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_view">sys_ui_view</sys_db_object>
+        <sys_id>2441fc9c2cdc4e58896efd12c506acc4</sys_id>
+        <sys_metadata>785f7a9fc86332107f444faae5df98ea</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default view Copy</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">65aeae16082732107f44cb12657cc4d0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">65aeae16082732107f44cb12657cc4d0</sys_scope>
+        <sys_scope_delete display_value="">98b0a1c2f97c4058b335a103769ec671</sys_scope_delete>
+        <sys_update_name>sys_ui_view_785f7a9fc86332107f444faae5df98ea</sys_update_name>
+        <sys_update_version display_value="sys_ui_view_785f7a9fc86332107f444faae5df98ea">f85fba9fc86332107f444faae5df984f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 09:31:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
